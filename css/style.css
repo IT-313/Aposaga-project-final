@@ -29,11 +29,16 @@
   padding: 0;
 }
 
+html {
+  overflow-x: hidden;
+}
+
 body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
   color: var(--text-dark);
   background-color: var(--bg-light);
   line-height: 1.6;
+  overflow-x: hidden;
 }
 
 a {
@@ -51,6 +56,13 @@ img {
   object-fit: cover;
 }
 
+/* Container Utility for Fixed PC Alignment */
+.container {
+  width: 1200px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
 /* ==========================================================================
    2. NAVBAR
    ========================================================================== */
@@ -64,7 +76,8 @@ header {
 }
 
 .navbar {
-  max-width: 1200px;
+  width: 1200px;
+  max-width: 100%;
   margin: 0 auto;
   padding: 1.25rem 1.5rem;
   display: flex;
@@ -154,11 +167,12 @@ header {
 }
 
 .hero-content {
-  max-width: 1200px;
+  width: 1200px;
+  max-width: 100%;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 3rem;
+  grid-template-columns: 680px 420px; /* Fixed column sizes on PC */
+  justify-content: space-between;
   align-items: center;
   position: relative;
   z-index: 2;
@@ -179,24 +193,24 @@ header {
   max-width: 540px;
 }
 
-/* Search Box Form Layout */
+/* Search Box Form Layout (Fixed PC Layout) */
 .search-box {
   background-color: var(--card-bg);
   padding: 1rem;
   border-radius: var(--radius-lg);
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
   gap: 0.75rem;
   box-shadow: var(--shadow-lg);
 }
 
 .search-box input,
 .search-box select {
-  flex: 1 1 160px;
-  padding: 0.85rem 1rem;
+  width: 100%;
+  padding: 0.85rem 0.75rem;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   outline: none;
   background-color: var(--bg-light);
   color: var(--text-dark);
@@ -209,7 +223,7 @@ header {
 }
 
 .search-box button {
-  flex: 1 1 100%;
+  grid-column: 1 / -1; /* Spans full width across the bottom of search bar */
   background-color: var(--accent);
   color: #ffffff;
   border: none;
@@ -228,8 +242,9 @@ header {
   background-color: var(--primary-hover);
 }
 
-/* Hero Right Card */
+/* Hero Right Card (Fixed Width) */
 .hero-card {
+  width: 420px;
   background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -283,7 +298,8 @@ header {
    4. FEATURED PROPERTIES
    ========================================================================== */
 .featured {
-  max-width: 1200px;
+  width: 1200px;
+  max-width: 100%;
   margin: 0 auto;
   padding: 5rem 1.5rem;
 }
@@ -311,13 +327,16 @@ header {
   text-decoration: underline;
 }
 
+/* Fixed 3-Column Grid on PC */
 .property-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(3, 360px);
+  justify-content: space-between;
   gap: 2rem;
 }
 
 .card {
+  width: 360px;
   background: var(--card-bg);
   border-radius: var(--radius-lg);
   overflow: hidden;
@@ -332,7 +351,9 @@ header {
 }
 
 .card img {
+  width: 100%;
   height: 220px;
+  object-fit: cover;
 }
 
 .card-content {
@@ -384,12 +405,13 @@ header {
 .stats {
   background-color: var(--primary);
   color: #ffffff;
-  max-width: 1200px;
+  width: 1200px;
+  max-width: 100%;
   margin: 0 auto 5rem auto;
   border-radius: var(--radius-lg);
   padding: 3rem 2rem;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(4, 1fr);
   gap: 2rem;
   text-align: center;
 }
@@ -417,7 +439,8 @@ footer {
 }
 
 .footer-content {
-  max-width: 1200px;
+  width: 1200px;
+  max-width: 100%;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 2fr 1fr 1fr;
@@ -454,7 +477,8 @@ footer {
 footer hr {
   border: 0;
   border-top: 1px solid #1e293b;
-  max-width: 1200px;
+  width: 1200px;
+  max-width: 100%;
   margin: 0 auto 2rem auto;
 }
 
@@ -465,11 +489,66 @@ footer hr {
 }
 
 /* ==========================================================================
-   7. RESPONSIVE MEDIA QUERIES
+   7. RESPONSIVE BREAKPOINTS (FLUID FOR TABLETS & PHONES)
    ========================================================================== */
-@media (max-width: 992px) {
+@media (max-width: 1240px) {
+  /* Adapts PC fixed dimensions down fluidly if screen width drops below 1200px */
   .hero-content {
     grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+
+  .property-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .stats {
+    width: calc(100% - 3rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hero {
+    padding: 3rem 1rem;
+  }
+
+  .hero-left h1 {
+    font-size: 2.25rem;
+  }
+
+  .search-box {
+    grid-template-columns: 1fr;
+    padding: 0.85rem;
+  }
+
+  .search-box input,
+  .search-box select,
+  .search-box button {
+    min-height: 48px;
+  }
+
+  .property-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .stats {
+    width: 100%;
+    border-radius: 0;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2.5rem 1rem;
   }
 
   .footer-content {
@@ -478,17 +557,8 @@ footer hr {
   }
 }
 
-@media (max-width: 768px) {
-  .nav-links {
-    display: none; /* Hide navigation links on small screens */
-  }
-
-  .hero-left h1 {
-    font-size: 2.25rem;
-  }
-
-  .search-box input,
-  .search-box select {
-    flex: 1 1 100%;
+@media (max-width: 480px) {
+  .stats {
+    grid-template-columns: 1fr;
   }
 }
