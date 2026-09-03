@@ -1,0 +1,784 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #eef2ff;
+    color: #111827;
+    line-height: 1.5;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+/* ===== NAVBAR ===== */ 
+.navbar-custom { 
+    padding: 1rem 0; 
+    background: rgba(255, 255, 255, 0.95); 
+    backdrop-filter: blur(15px); 
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05); 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+    transition: box-shadow 0.2s; 
+} 
+ 
+.navbar-custom.scrolled { 
+    box-shadow: 0 10px 25px -10px rgba(0, 0, 0, 0.08); 
+} 
+ 
+.nav-brand { 
+    display: flex; 
+    align-items: center; 
+    gap: 0.6rem; 
+    font-weight: 700; 
+    font-size: 1.6rem; 
+    color: #0f172a; 
+} 
+ 
+.nav-brand i { 
+    color: #2563eb; 
+    font-size: 1.9rem; 
+} 
+ 
+.nav-links { 
+    display: flex; 
+    gap: 1.8rem; 
+    list-style: none; 
+    margin: 0; 
+    padding: 0; 
+    font-weight: 500; 
+    color: #1e293b; 
+} 
+ 
+.nav-links a { 
+    position: relative; 
+    padding: 0.3rem 0; 
+    font-size: 0.95rem; 
+} 
+ 
+.nav-links a::after { 
+    content: ''; 
+    position: absolute; 
+    bottom: -4px; 
+    left: 0; 
+    width: 0%; 
+    height: 2px; 
+    background: #2563eb; 
+    transition: width 0.25s ease; 
+    border-radius: 10px; 
+} 
+ 
+.nav-links a:hover::after, 
+.nav-links a.active::after { 
+    width: 100%; 
+} 
+ 
+.nav-actions { 
+    display: flex; 
+    align-items: center; 
+    gap: 0.8rem; 
+} 
+ 
+.btn-fav { 
+    background: white; 
+    border: 1px solid #e2e8f0; 
+    border-radius: 40px; 
+    width: 42px; 
+    height: 42px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 1.2rem; 
+    color: #475569; 
+    transition: all 0.2s; 
+    cursor: pointer; 
+} 
+ 
+.btn-fav:hover { 
+    background: #fee2e2; 
+    border-color: #fecaca; 
+    color: #dc2626; 
+} 
+ 
+.btn-login { 
+    background: #0f172a; 
+    color: white; 
+    border: none; 
+    border-radius: 40px; 
+    padding: 0.6rem 1.5rem; 
+    font-weight: 600; 
+    transition: all 0.2s; 
+    font-size: 0.9rem; 
+    cursor: pointer; 
+} 
+ 
+.btn-login:hover { 
+    background: #1e293b; 
+    transform: translateY(-2px); 
+    box-shadow: 0 10px 15px -5px rgba(15, 23, 42, 0.2); 
+} 
+
+
+/* =========================================================
+   MAIN PAGE CONTAINER (FIXED ALIGNMENT)
+========================================================= */
+
+.page-container {
+    max-width: 1200px;
+    margin: 20px auto; /* Added 20px top margin to separate card from navbar cleanly */
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(15, 23, 42, 0.04);
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    padding: 40px 40px 0;
+}
+
+.hero-content {
+    padding: 10px 25px 35px;
+}
+
+.eyebrow {
+    display: inline-block;
+    padding: 6px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 50px;
+    font-size: 10px;
+    color: #374151;
+    background: #ffffff;
+}
+
+.hero h1 {
+    margin-top: 15px;
+    font-size: clamp(40px, 5vw, 64px);
+    font-weight: 500;
+    letter-spacing: -3px;
+    line-height: 1.05;
+    color: #111827;
+}
+
+.hero p {
+    margin-top: 14px;
+    max-width: 650px;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+
+/* =========================================================
+   HERO IMAGE
+========================================================= */
+
+.hero-image-wrapper {
+    position: relative;
+    overflow: visible;
+}
+
+.hero-image {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+
+/* =========================================================
+   SEARCH BOX
+========================================================= */
+
+.search-box {
+    position: absolute;
+    left: 50%;
+    bottom: -32px;
+    transform: translateX(-50%);
+    width: calc(100% - 80px);
+    padding: 7px;
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 50px;
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.15);
+}
+
+.search-tabs {
+    display: flex;
+    gap: 2px;
+    padding: 3px;
+    border-right: 1px solid #e5e7eb;
+}
+
+.search-tab {
+    border: none;
+    background: transparent;
+    padding: 9px 14px;
+    border-radius: 50px;
+    font-size: 11px;
+    color: #6b7280;
+    cursor: pointer;
+}
+
+.search-tab.active {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+.location-select {
+    padding: 0 20px;
+    min-width: 130px;
+}
+
+.location-select small {
+    display: block;
+    font-size: 9px;
+    color: #9ca3af;
+}
+
+.location-select span {
+    font-size: 11px;
+    color: #111827;
+}
+
+.location-select i {
+    margin-left: 4px;
+}
+
+.search-input {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 15px;
+    background: #f5f5f5;
+    border-radius: 50px;
+    height: 38px;
+}
+
+.search-input i {
+    color: #6b7280;
+}
+
+.search-input input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 10px;
+}
+
+.filter-button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: transparent;
+    color: #374151;
+    cursor: pointer;
+}
+
+.search-button {
+    border: none;
+    padding: 12px 23px;
+    border-radius: 50px;
+    background: #111827;
+    color: white;
+    font-size: 11px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.search-button:hover {
+    background: #374151;
+}
+
+
+/* =========================================================
+   CONTENT SECTIONS
+========================================================= */
+
+.content-section {
+    padding: 85px 60px 20px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.section-heading h2,
+.section-title h2 {
+    font-size: 25px;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+
+.section-heading p {
+    max-width: 310px;
+    font-size: 11px;
+    line-height: 1.6;
+    color: #4b5563;
+}
+
+
+/* =========================================================
+   CITY CARDS
+========================================================= */
+
+.city-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.city-card {
+    position: relative;
+    height: 140px;
+    overflow: hidden;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+.city-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.city-card:hover img {
+    transform: scale(1.08);
+}
+
+.city-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.55),
+        transparent 60%
+    );
+}
+
+.city-card span {
+    position: absolute;
+    bottom: 12px;
+    left: 14px;
+    color: white;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================================================
+   PROPERTY SECTION
+========================================================= */
+
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.section-title a {
+    font-size: 11px;
+    color: #374151;
+}
+
+.section-title a i {
+    margin-left: 5px;
+}
+
+
+/* =========================================================
+   PROPERTY CARDS
+========================================================= */
+
+.property-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.property-card {
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(15, 23, 42, 0.1);
+}
+
+.property-image {
+    position: relative;
+    height: 240px;
+    overflow: hidden;
+}
+
+.property-image img {
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+
+.property-card:hover .property-image img {
+    transform: scale(1.05);
+}
+
+.virtual-tour {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 6px 10px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50px;
+    font-size: 9px;
+    color: #374151;
+}
+
+.favorite {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.property-content {
+    padding: 17px;
+}
+
+.property-location {
+    font-size: 9px;
+    color: #9ca3af;
+    margin-bottom: 4px;
+}
+
+.property-content h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.property-info {
+    display: flex;
+    gap: 12px;
+    color: #6b7280;
+    font-size: 9px;
+    margin-bottom: 15px;
+}
+
+.property-info i {
+    margin-right: 3px;
+}
+
+.price {
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.home-cta {
+    margin: 60px;
+    padding: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #111827;
+    color: white;
+    border-radius: 22px;
+}
+
+.home-cta .eyebrow {
+    color: white;
+    background: transparent;
+    border-color: #374151;
+}
+
+.home-cta h2 {
+    margin-top: 15px;
+    font-size: 32px;
+    line-height: 1.1;
+    font-weight: 500;
+    letter-spacing: -1.5px;
+}
+
+.home-cta p {
+    margin-top: 12px;
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.cta-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    background: white;
+    color: #111827;
+    border-radius: 50px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer-modern { 
+    background: white; 
+    padding: 3rem 0 1.5rem; 
+    border-top: 1px solid #e2e8f0; 
+    margin-top: 0; 
+} 
+ 
+.footer-modern h5 { 
+    font-weight: 700; 
+    margin-bottom: 1rem; 
+} 
+ 
+.footer-modern ul { 
+    list-style: none; 
+    padding: 0; 
+} 
+ 
+.footer-modern ul li { 
+    margin-bottom: 0.5rem; 
+    color: #475569; 
+    cursor: pointer; 
+    transition: color 0.2s; 
+} 
+ 
+.footer-modern ul li:hover { 
+    color: #2563eb; 
+} 
+ 
+.footer-bottom { 
+    text-align: center; 
+    color: #64748b; 
+    font-size: 0.9rem; 
+    padding-top: 2rem; 
+    border-top: 1px solid #f1f5f9; 
+} 
+
+
+/* =========================================================
+   RESPONSIVE — TABLET
+========================================================= */
+
+@media (max-width: 992px) {
+    .nav-links { 
+        display: none; 
+    }
+
+    .page-container {
+        margin: 15px;
+    }
+
+    .hero {
+        padding: 30px 25px 0;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .search-box {
+        width: calc(100% - 40px);
+    }
+
+    .city-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .city-card.large {
+        grid-column: span 2;
+    }
+
+    .property-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 20px 15px 0;
+    }
+
+    .hero-content {
+        padding: 25px 10px 30px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        letter-spacing: -2px;
+    }
+
+    .hero-image {
+        height: 300px;
+        border-radius: 16px;
+    }
+
+    .search-box {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        transform: none;
+        width: 100%;
+        margin-top: -25px;
+        border-radius: 20px;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .search-tabs {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #e5e7eb;
+        margin-bottom: 8px;
+    }
+
+    .location-select {
+        width: 100%;
+        padding: 8px 12px;
+    }
+
+    .search-input {
+        width: calc(100% - 50px);
+        flex: none;
+    }
+
+    .filter-button {
+        width: 40px;
+    }
+
+    .search-button {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .content-section {
+        padding: 55px 25px 20px;
+    }
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading p {
+        margin-top: 12px;
+    }
+
+    .city-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .city-card.large {
+        grid-column: span 2;
+    }
+
+    .property-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-cta {
+        margin: 40px 25px;
+        padding: 30px;
+        display: block;
+    }
+
+    .home-cta h2 {
+        font-size: 27px;
+    }
+
+    .cta-button {
+        display: inline-flex;
+        margin-top: 20px;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE — SMALL PHONE
+========================================================= */
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 12px;
+    }
+
+    .city-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .city-card.large {
+        grid-column: span 1;
+    }
+
+    .city-card {
+        height: 160px;
+    }
+
+    .section-title h2 {
+        font-size: 21px;
+    }
+}

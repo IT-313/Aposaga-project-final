@@ -19,19 +19,17 @@
 <header>
     <nav class="navbar navbar-expand-lg navbar-custom" id="mainNavbar">
         <div class="container">
-            <a class="nav-brand" href="#">
+            <a class="nav-brand" href="index.html#home">
                 <i class="fa-solid fa-house-chimney"></i>
                 <span>HomeQuest</span>
             </a>
             <div class="d-flex align-items-center gap-3">
                 <ul class="nav-links d-none d-lg-flex align-items-center">
-                    <li><a href="index.html#home" class="active">Home</a></li>
-                    <li><a href="index.html#properties">Properties</a></li>
-                    <li><a href="index.html#properties">Buy</a></li>
-                    <li><a href="index.html#properties">Rent</a></li>
-                    <li><a href="index.html#agents">Agents</a></li>
-                    <li><a href="pages/about.html">About</a></li>
-                    <li><a href="index.html#contact">Contact</a></li>
+                   <li><a href="index.html#home" class="active">Home</a></li>
+                   <li><a href="index.html#properties">Properties</a></li>
+                   <li><a href="pages/gallery.html">Gallery</a></li>
+                   <li><a href="pages/about.html">About Us</a></li>
+                   <li><a href="index.html#contact">Contact</a></li>
                 </ul>
                 <div class="nav-actions">
                     <button class="btn-fav" aria-label="favorites"><i class="fa-regular fa-heart"></i></button>
@@ -116,7 +114,7 @@
 <section class="container py-5" id="properties" style="margin-top: 1rem;">
     <div class="section-title">
         <h2>Featured Properties</h2>
-        <a href="#">View All <i class="fa-solid fa-arrow-right ms-1"></i></a>
+        <a href="index.html#properties">View All <i class="fa-solid fa-arrow-right ms-1"></i></a>
     </div>
     <div class="row g-4">
         <div class="col-md-6 col-lg-4">
@@ -190,31 +188,37 @@
         </div>
     </div>
 </section>
-
-<!-- ================= FOOTER ================= -->
-<footer class="footer-modern" id="contact">
+<!-- FOOTER -->
+<footer class="footer-modern">
     <div class="container">
         <div class="row g-4">
+
             <div class="col-md-5">
-                <h5><i class="fa-solid fa-house me-2" style="color:#2563eb;"></i>HomeQuest</h5>
-                <p class="text-muted">Helping you find your dream property with trusted real estate services, transparent pricing, and modern tools.</p>
+                <h5><i class="fa-solid fa-house me-2 text-primary"></i>HomeQuest</h5>
+                <p class="text-muted">
+                    Helping you find your dream property with trusted real estate services.
+                </p>
             </div>
+
             <div class="col-md-3">
                 <h5>Quick Links</h5>
-                <ul>
-                    <li><i class="fa-solid fa-chevron-right me-1 small"></i>Home</li>
-                    <li><i class="fa-solid fa-chevron-right me-1 small"></i>Properties</li>
-                    <li><i class="fa-solid fa-chevron-right me-1 small"></i>Buy</li>
-                    <li><i class="fa-solid fa-chevron-right me-1 small"></i>Rent</li>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-decoration-none text-muted">Home</a></li>
+                    <li><a href="index.html#properties" class="text-decoration-none text-muted">Properties</a></li>
+                    <li><a href="pages/gallery.html" class="text-decoration-none text-muted">Gallery</a></li>
+                    <li><a href="pages/about.html" class="text-decoration-none text-muted">About</a></li>
                 </ul>
             </div>
+
             <div class="col-md-4">
                 <h5>Contact</h5>
-                <p class="mb-2"><i class="fa-regular fa-envelope me-2"></i>info@homequest.com</p>
+                <p><i class="fa-regular fa-envelope me-2"></i>info@homequest.com</p>
                 <p><i class="fa-solid fa-phone me-2"></i>+63 991 103 2708</p>
             </div>
+
         </div>
-        <div class="footer-bottom mt-4">
+
+        <div class="footer-bottom mt-4 text-center">
             © 2026 HomeQuest Real Estate. All Rights Reserved.
         </div>
     </div>

@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SquareHome | Find Your Home</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="../css/gallery.css">
+</head>
+
+<body>
+    <!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-custom" id="mainNavbar">
+    <div class="container">
+      <a class="nav-brand" href="index.html#home">
+       <i class="fa-solid fa-house-chimney"></i>
+        <span>HomeQuest</span>
+       </a>
+        <div class="d-flex align-items-center gap-3">
+            <ul class="nav-links d-none d-lg-flex align-items-center">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#properties">Properties</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-fav" aria-label="favorites"><i class="fa-regular fa-heart"></i></button>
+                <button class="btn-login">Login</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+    <!-- ================= HERO ================= -->
+
+    <main class="page-container">
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    Elevate Your Living Experience
+                </span>
+
+                <h1>
+                    Find Homes in<br>
+                    Your Budget
+                </h1>
+
+                <p>
+                    Ready for a new chapter?
+                    We'll help you discover a home that suits your needs.
+                </p>
+
+            </div>
+
+
+            <!-- Hero Image -->
+
+            <div class="hero-image-wrapper">
+
+                <img
+                    src="../images/lumina-iloilo-showcase-area-1366x916px.webp"
+                    alt="Beautiful modern homes"
+                    class="hero-image"
+                >
+
+
+                <!-- Search Box -->
+
+                <div class="search-box">
+
+                    <div class="search-tabs">
+
+                        <button class="search-tab active">
+                            Buy
+                        </button>
+
+                        <button class="search-tab">
+                            Rent
+                        </button>
+
+                        <button class="search-tab">
+                            Sell
+                        </button>
+
+                    </div>
+
+
+                    <div class="location-select">
+
+                        <small>Location</small>
+
+                        <span>
+                            New York City
+                            <i class="bi bi-chevron-down"></i>
+                        </span>
+
+                    </div>
+
+
+                    <div class="search-input">
+
+                        <i class="bi bi-search"></i>
+
+                        <input
+                            type="text"
+                            placeholder="City, Neighborhood, Address, School, ZIP..."
+                        >
+
+                    </div>
+
+
+                    <button class="filter-button">
+                        <i class="bi bi-sliders"></i>
+                    </button>
+
+
+                    <button class="search-button">
+                        Search Properties
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CITIES ================= -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Explore top cities.</h2>
+                </div>
+
+                <p>
+                    Explore an <strong>exclusive</strong> selection of
+                    <strong>homes</strong> in the most sought-after cities
+                    and uncover your perfect match.
+                    <br>
+                    Advanced search tools
+                </p>
+
+            </div>
+
+
+            <div class="city-grid">
+
+                <div class="city-card large">
+
+                    <img src="../images/lumina-iloilo-showcase-area-1366x916px.webp" alt="New York">
+
+                    <div class="city-overlay"></div>
+
+                    <span>NEW YORK</span>
+
+                </div>
+
+
+                <div class="city-card">
+
+                    <img src="../images/579199583_4252428225077182_5075254332906411146_n.jpg" alt="California">
+
+                    <div class="city-overlay"></div>
+
+                    <span>CALIFORNIA</span>
+
+                </div>
+
+
+                <div class="city-card">
+
+                    <img src="../images/HOUSE2.jpg" alt="Florida">
+
+                    <div class="city-overlay"></div>
+
+                    <span>FLORIDA</span>
+
+                </div>
+
+
+                <div class="city-card">
+
+                    <img src="../images/images.jpg" alt="Boston">
+
+                    <div class="city-overlay"></div>
+
+                    <span>BOSTON</span>
+
+                </div>
+
+
+                <div class="city-card">
+
+                    <img src="../images/lumina-iloilo-showcase-area-1366x916px.webp" alt="Virginia">
+
+                    <div class="city-overlay"></div>
+
+                    <span>VIRGINIA</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= POPULAR HOMES ================= -->
+
+        <section class="content-section">
+
+            <div class="section-title">
+
+                <h2>Our Popular Homes</h2>
+
+                <a href="../index.html#properties">
+                    Explore All
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="property-grid">
+
+
+                <!-- Property 1 -->
+
+                <article class="property-card">
+
+                    <div class="property-image">
+
+                        <img
+                            src="../images/lumina-iloilo-showcase-area-1366x916px.webp"
+                            alt="Modern Family Home"
+                        >
+
+                        <span class="virtual-tour">
+                            <i class="bi bi-eye"></i>
+                            Virtual Tour
+                        </span>
+
+                        <button class="favorite">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="property-content">
+
+                        <div class="property-location">
+                            Austin, Texas
+                        </div>
+
+                        <h3>
+                            Modern Family Home
+                        </h3>
+
+                        <div class="property-info">
+
+                            <span>
+                                <i class="bi bi-bed"></i>
+                                4 Beds
+                            </span>
+
+                            <span>
+                                <i class="bi bi-droplet"></i>
+                                3 Baths
+                            </span>
+
+                            <span>
+                                <i class="bi bi-aspect-ratio"></i>
+                                2,400 sqft
+                            </span>
+
+                        </div>
+
+                        <strong class="price">
+                            $450,000
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Property 2 -->
+
+                <article class="property-card">
+
+                    <div class="property-image">
+
+                        <img
+                            src="../images/HOUSE2.jpg"
+                            alt="Mountain View House"
+                        >
+
+                        <button class="favorite">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="property-content">
+
+                        <div class="property-location">
+                            Denver, Colorado
+                        </div>
+
+                        <h3>
+                            Mountain View House
+                        </h3>
+
+                        <div class="property-info">
+
+                            <span>
+                                <i class="bi bi-bed"></i>
+                                3 Beds
+                            </span>
+
+                            <span>
+                                <i class="bi bi-droplet"></i>
+                                2 Baths
+                            </span>
+
+                            <span>
+                                <i class="bi bi-aspect-ratio"></i>
+                                1,950 sqft
+                            </span>
+
+                        </div>
+
+                        <strong class="price">
+                            $520,000
+                        </strong>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Property 3 -->
+
+                <article class="property-card">
+
+                    <div class="property-image">
+
+                        <img
+                            src="../images/579199583_4252428225077182_5075254332906411146_n.jpg"
+                            alt="Luxury Modern House"
+                        >
+
+                        <span class="virtual-tour">
+                            <i class="bi bi-eye"></i>
+                            Virtual Tour
+                        </span>
+
+                        <button class="favorite">
+                            <i class="bi bi-heart"></i>
+                        </button>
+
+                    </div>
+
+
+                    <div class="property-content">
+
+                        <div class="property-location">
+                            Miami, Florida
+                        </div>
+
+                        <h3>
+                            Luxury Modern House
+                        </h3>
+
+                        <div class="property-info">
+
+                            <span>
+                                <i class="bi bi-bed"></i>
+                                5 Beds
+                            </span>
+
+                            <span>
+                                <i class="bi bi-droplet"></i>
+                                4 Baths
+                            </span>
+
+                            <span>
+                                <i class="bi bi-aspect-ratio"></i>
+                                3,100 sqft
+                            </span>
+
+                        </div>
+
+                        <strong class="price">
+                            $680,000
+                        </strong>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CTA ================= -->
+
+        <section class="home-cta">
+
+            <div>
+
+                <span class="eyebrow">
+                    Start Your Journey
+                </span>
+
+                <h2>
+                    Find a place you'll<br>
+                    love to call home.
+                </h2>
+
+                <p>
+                    Discover properties that match your lifestyle,
+                    preferences, and budget.
+                </p>
+
+            </div>
+
+            <a href="../index.html#properties" class="cta-button">
+                Explore Properties
+                <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </section>
+
+    </main>
+<!-- FOOTER -->
+<footer class="footer-modern">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-5">
+                <h5><i class="fa-solid fa-house me-2 text-primary"></i>HomeQuest</h5>
+                <p class="text-muted">
+                    Helping you find your dream property with trusted real estate services.
+                </p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="../index.html" class="text-decoration-none text-muted">Home</a></li>
+                    <li><a href="../index.html#properties" class="text-decoration-none text-muted">Properties</a></li>
+                    <li><a href="gallery.html" class="text-decoration-none text-muted">Gallery</a></li>
+                    <li><a href="about.html" class="text-decoration-none text-muted">About</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Contact</h5>
+                <p><i class="fa-regular fa-envelope me-2"></i>info@homequest.com</p>
+                <p><i class="fa-solid fa-phone me-2"></i>+63 991 103 2708</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom mt-4 text-center">
+            © 2026 HomeQuest Real Estate. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+ 
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>

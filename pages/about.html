@@ -3,12 +3,281 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About · HomeQuest</title>
+    <title>About Us · HomeQuest</title>
+
+    <!-- Bootstrap & Font Awesome -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/about.css">
 </head>
 <body>
-    <a href="../index.html">Back to HomeQuest</a>
 
-    <script src="../js/script.js"></script>
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-custom" id="mainNavbar">
+    <div class="container">
+        <a class="nav-brand" href="../index.html#home">
+            <i class="fa-solid fa-house-chimney"></i>
+            <span>HomeQuest</span>
+        </a>
+        <div class="d-flex align-items-center gap-3">
+            <ul class="nav-links d-none d-lg-flex align-items-center">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#properties">Properties</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-fav" aria-label="favorites"><i class="fa-regular fa-heart"></i></button>
+                <button class="btn-login">Login</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="about-hero">
+    <div class="container">
+        <div class="breadcrumb-custom mb-3">
+            <a href="../index.html">Home</a>
+            <span> / About</span>
+        </div>
+
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-3">
+                    Building Trust, One Home at a Time
+                </h1>
+                <p class="lead">
+                    HomeQuest helps buyers, renters, and sellers find verified
+                    properties with confidence through trusted agents and transparent transactions.
+                </p>
+            </div>
+
+            <div class="col-lg-6">
+                <AsyncImage query="modern luxury house exterior with blue sky" aspectRatio="5:4" width="100%" maxHeight=420/>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="py-5">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <div style="width: 100%; max-height: 420px; aspect-ratio: 5/4; overflow: hidden; border-radius: 20px;">
+                <img 
+                     src="../images/agentshow.jpg"
+                     alt="Real estate agent showing house to family" 
+                     style="width: 100%; height: 100%; object-fit: cover;"
+    >
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h2 class="fw-bold mb-3">Our Story</h2>
+                <p>
+                    HomeQuest was created with a simple mission: make finding a home easier,
+                    safer, and more transparent. We connect clients with verified listings,
+                    experienced agents, and modern tools that simplify every step of the journey.
+                </p>
+
+                <p>
+                    Whether you're buying your first home, renting an apartment,
+                    or investing in property, we're here to guide you with confidence.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- VALUES -->
+<section class="py-5 bg-light">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Our Core Values</h2>
+            <p class="text-muted">Everything we do is built around trust, innovation, and service.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+                <div class="about-card text-center">
+                    <div class="icon-box mx-auto">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h5>Trust</h5>
+                    <p>Verified listings and secure transactions for every client.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="about-card text-center">
+                    <div class="icon-box mx-auto">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <h5>Innovation</h5>
+                    <p>Modern tools that simplify property searching and decision-making.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="about-card text-center">
+                    <div class="icon-box mx-auto">
+                        <i class="fa-solid fa-user-group"></i>
+                    </div>
+                    <h5>Service</h5>
+                    <p>Dedicated professionals who prioritize your needs.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="about-card text-center">
+                    <div class="icon-box mx-auto">
+                        <i class="fa-solid fa-house"></i>
+                    </div>
+                    <h5>Quality</h5>
+                    <p>Carefully selected properties that meet high standards.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center g-4">
+
+            <div class="col-6 col-md-3">
+                <h2 class="fw-bold text-primary">500+</h2>
+                <p>Properties Listed</p>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h2 class="fw-bold text-primary">200+</h2>
+                <p>Happy Clients</p>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h2 class="fw-bold text-primary">50+</h2>
+                <p>Expert Agents</p>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <h2 class="fw-bold text-primary">10+</h2>
+                <p>Years of Experience</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TEAM -->
+<section class="py-5 bg-light">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Meet Our Team</h2>
+            <p class="text-muted">Experienced professionals ready to help you find your perfect property.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="team-card">
+                    <AsyncImage query="professional real estate agent woman portrait" aspectRatio="4:5" width="100%" maxHeight=280 radius=none/>
+                    <div class="p-4 text-center">
+                        <h5>Sarah Reyes</h5>
+                        <p class="text-primary">Senior Property Consultant</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="team-card">
+                    <AsyncImage query="professional real estate agent man portrait" aspectRatio="4:5" width="100%" maxHeight=280 radius=none/>
+                    <div class="p-4 text-center">
+                        <h5>James Cruz</h5>
+                        <p class="text-primary">Sales Manager</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="team-card">
+                    <AsyncImage query="professional woman real estate advisor portrait" aspectRatio="4:5" width="100%" maxHeight=280 radius=none/>
+                    <div class="p-4 text-center">
+                        <h5>Maria Santos</h5>
+                        <p class="text-primary">Client Success Advisor</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="py-5">
+    <div class="container">
+        <div class="cta text-center">
+            <h2 class="fw-bold mb-3">Ready to Find Your Dream Home?</h2>
+            <p class="mb-4">
+                Browse verified listings and connect with trusted real estate experts today.
+            </p>
+
+            <a href="../index.html#properties" class="btn btn-custom">
+                Browse Properties
+            </a>
+        </div>
+    </div>
+</section>
+<!-- FOOTER -->
+<footer class="footer-modern">
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-5">
+                <h5><i class="fa-solid fa-house me-2 text-primary"></i>HomeQuest</h5>
+                <p class="text-muted">
+                    Helping you find your dream property with trusted real estate services.
+                </p>
+            </div>
+
+            <div class="col-md-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="../index.html" class="text-decoration-none text-muted">Home</a></li>
+                    <li><a href="../index.html#properties" class="text-decoration-none text-muted">Properties</a></li>
+                    <li><a href="gallery.html" class="text-decoration-none text-muted">Gallery</a></li>
+                    <li><a href="about.html" class="text-decoration-none text-muted">About</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Contact</h5>
+                <p><i class="fa-regular fa-envelope me-2"></i>info@homequest.com</p>
+                <p><i class="fa-solid fa-phone me-2"></i>+63 991 103 2708</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom mt-4 text-center">
+            © 2026 HomeQuest Real Estate. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/script.js"></script>
+
 </body>
 </html>

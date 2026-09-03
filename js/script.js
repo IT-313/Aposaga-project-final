@@ -58,4 +58,5 @@
             el.style.transform = 'translateY(0)';
         }, 300);
     });
-})();s
+
+})();
