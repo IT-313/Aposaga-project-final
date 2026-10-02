@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services · HomeQuest</title>
+
+    <!-- Bootstrap 5 & Font Awesome & Google Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+
+    <!-- Main style (shared with index) -->
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Services page specific styles -->
+    <link rel="stylesheet" href="../css/services.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-custom" id="mainNavbar">
+    <div class="container">
+        <a class="nav-brand" href="../index.html#home">
+            <i class="fa-solid fa-house-chimney"></i>
+            <span>HomeQuest</span>
+        </a>
+        <div class="d-flex align-items-center gap-3">
+            <ul class="nav-links d-none d-lg-flex align-items-center">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="properties.html">Properties</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+               <li><a href="contact.html">Contact</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-fav" aria-label="favorites"><i class="fa-regular fa-heart"></i></button>
+                <button class="btn-login">Login</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ================= SERVICES HERO ================= -->
+<section class="services-hero">
+    <div class="container position-relative z-2">
+        <div class="breadcrumb-custom mb-3">
+            <a href="../index.html">Home</a>
+            <span> / Services</span>
+        </div>
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <span class="eyebrow">WHAT WE OFFER</span>
+                <h1 class="display-3 fw-bold mt-3 mb-4">
+                    Comprehensive Real Estate Services
+                </h1>
+                <p class="lead text-white-50">
+                    From buying and selling to expert consulting — we provide end-to-end support 
+                    to make your property journey seamless and secure.
+                </p>
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a href="#services-grid" class="btn btn-light btn-lg rounded-pill px-4 py-3 fw-semibold">
+                        Explore Services <i class="fa-solid fa-arrow-down ms-2"></i>
+                    </a>
+                    <a href="contact.html" class="btn btn-outline-light btn-lg rounded-pill px-4 py-3 fw-semibold">
+                        Talk to an Agent
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-5">
+                <div class="hero-service-card glass-card p-4 p-xl-5">
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <div class="icon-circle bg-primary text-white">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-0 text-dark">Why choose us?</h3>
+                    </div>
+                    <ul class="list-unstyled service-highlights">
+                        <li><i class="fa-solid fa-circle-check text-primary me-2"></i> 500+ verified listings</li>
+                        <li><i class="fa-solid fa-circle-check text-primary me-2"></i> 50+ expert agents</li>
+                        <li><i class="fa-solid fa-circle-check text-primary me-2"></i> 10+ years of experience</li>
+                        <li><i class="fa-solid fa-circle-check text-primary me-2"></i> 100% secure transactions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= SERVICES GRID ================= -->
+<section class="py-5" id="services-grid">
+    <div class="container">
+        <div class="section-title text-center mb-5">
+            <h2 class="fw-bold display-6">Our Core Services</h2>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Tailored solutions for buyers, sellers, renters, and investors.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Service 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card h-100">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-house-chimney-window"></i>
+                    </div>
+                    <h3>Buy a Home</h3>
+                    <p>Browse thousands of verified listings and get expert guidance to find the perfect property that fits your budget and lifestyle.</p>
+                    <a href="../index.html#properties" class="service-link">Browse listings <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Service 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card h-100">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-tag"></i>
+                    </div>
+                    <h3>Sell Your Property</h3>
+                    <p>Get maximum value for your property with our market analysis, professional photography, and wide network of qualified buyers.</p>
+                    <a href="#" class="service-link">Get a valuation <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Service 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card h-100">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-key"></i>
+                    </div>
+                    <h3>Rent & Lease</h3>
+                    <p>Whether you're looking for a temporary home or an investment property, we connect you with quality rentals and reliable tenants.</p>
+                    <a href="#" class="service-link">Find rentals <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Service 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card h-100">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3>Investment Consulting</h3>
+                    <p>Make informed decisions with our data-driven insights, ROI analysis, and personalized investment strategies.</p>
+                    <a href="#" class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Service 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card h-100">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-file-signature"></i>
+                    </div>
+                    <h3>Legal & Documentation</h3>
+                    <p>We handle all paperwork, title transfers, and legal checks so you can focus on what matters — your new home.</p>
+                    <a href="#" class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <!-- Service 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card h-100">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-couch"></i>
+                    </div>
+                    <h3>Property Management</h3>
+                    <p>Full-service management for landlords: tenant screening, maintenance, rent collection, and more.</p>
+                    <a href="#" class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PROCESS SECTION ================= -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="section-title text-center mb-5">
+            <h2 class="fw-bold display-6">How It Works</h2>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                A simple, transparent process from start to finish.
+            </p>
+        </div>
+        <div class="row g-4 process-row">
+            <div class="col-md-3">
+                <div class="process-step text-center">
+                    <div class="step-number">1</div>
+                    <h5>Consultation</h5>
+                    <p class="text-muted small">Tell us your needs and preferences.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="process-step text-center">
+                    <div class="step-number">2</div>
+                    <h5>Property Match</h5>
+                    <p class="text-muted small">We curate listings that fit your criteria.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="process-step text-center">
+                    <div class="step-number">3</div>
+                    <h5>Viewings & Offers</h5>
+                    <p class="text-muted small">Tour properties and make informed offers.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="process-step text-center">
+                    <div class="step-number">4</div>
+                    <h5>Closing</h5>
+                    <p class="text-muted small">We handle paperwork and get you the keys.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="py-5" id ="contact"></section>
+    <div class="container">
+        <div class="cta-services text-center text-white p-5 rounded-4">
+            <h2 class="fw-bold mb-3">Ready to get started?</h2>
+            <p class="mb-4 mx-auto" style="max-width: 600px;">
+                Speak with one of our experienced agents today and let us help you find your dream property.
+            </p>
+            <a href="contact.html" class="btn btn-light btn-lg rounded-pill px-5 py-3 fw-semibold text-primary">
+                Contact Us <i class="fa-solid fa-arrow-right ms-2"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer-modern">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-5">
+                <h5><i class="fa-solid fa-house me-2 text-primary"></i>HomeQuest</h5>
+                <p class="text-muted">
+                    Helping you find your dream property with trusted real estate services.
+                </p>
+            </div>
+            <div class="col-md-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="../index.html" class="text-decoration-none text-muted">Home</a></li>
+                    <li><a href="../index.html#properties" class="text-decoration-none text-muted">Properties</a></li>
+                    <li><a href="gallery.html" class="text-decoration-none text-muted">Gallery</a></li>
+                    <li><a href="about.html" class="text-decoration-none text-muted">About</a></li>
+                    <li><a href="services.html" class="text-decoration-none text-muted">Services</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h5>Contact</h5>
+                <p><i class="fa-regular fa-envelope me-2"></i>info@homequest.com</p>
+                <p><i class="fa-solid fa-phone me-2"></i>+63 991 103 2708</p>
+            </div>
+        </div>
+        <div class="footer-bottom mt-4 text-center">
+            © 2026 HomeQuest Real Estate. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="../js/script.js"></script>
+</body>
+</html>

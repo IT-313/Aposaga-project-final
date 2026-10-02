@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties · HomeQuest</title>
+
+    <!-- Bootstrap 5 & Font Awesome & Google Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+
+    <!-- Main style (shared with index) -->
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Properties page specific styles -->
+    <link rel="stylesheet" href="../css/properties.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-custom" id="mainNavbar">
+    <div class="container">
+        <a class="nav-brand" href="../index.html#home">
+            <i class="fa-solid fa-house-chimney"></i>
+            <span>HomeQuest</span>
+        </a>
+        <div class="d-flex align-items-center gap-3">
+            <ul class="nav-links d-none d-lg-flex align-items-center">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="properties.html" class="active">Properties</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-fav" aria-label="favorites"><i class="fa-regular fa-heart"></i></button>
+                <button class="btn-login">Login</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ================= PROPERTIES HERO ================= -->
+<section class="properties-hero">
+    <div class="container position-relative z-2">
+        <div class="breadcrumb-custom mb-3">
+            <a href="../index.html">Home</a>
+            <span> / Properties</span>
+        </div>
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <span class="eyebrow">EXPLORE LISTINGS</span>
+                <h1 class="display-3 fw-bold mt-3 mb-4">
+                    Find Your Perfect Property
+                </h1>
+                <p class="lead text-white-50">
+                    Browse through our curated collection of verified properties for sale and rent.
+                    Use the filters below to narrow down your search.
+                </p>
+            </div>
+            <div class="col-lg-5">
+                <div class="hero-stats-card glass-card p-4 p-xl-5">
+                    <div class="row text-center g-3">
+                        <div class="col-6">
+                            <div class="stat-mini">
+                                <h3 class="fw-bold text-primary mb-0">500+</h3>
+                                <small class="text-muted">Listings</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-mini">
+                                <h3 class="fw-bold text-primary mb-0">50+</h3>
+                                <small class="text-muted">Agents</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-mini">
+                                <h3 class="fw-bold text-primary mb-0">200+</h3>
+                                <small class="text-muted">Happy Clients</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-mini">
+                                <h3 class="fw-bold text-primary mb-0">10+</h3>
+                                <small class="text-muted">Years</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FILTER BAR ================= -->
+<section class="filter-section">
+    <div class="container">
+        <div class="filter-bar">
+            <div class="row g-3 align-items-end">
+                <div class="col-lg-3 col-md-6">
+                    <label class="filter-label">Location</label>
+                    <div class="filter-input-wrap">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <input type="text" id="searchLocation" class="filter-input" placeholder="City, area, or ZIP">
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <label class="filter-label">Property Type</label>
+                    <div class="filter-input-wrap">
+                        <i class="fa-solid fa-house"></i>
+                        <select id="filterType" class="filter-input">
+                            <option value="all">All Types</option>
+                            <option value="house">House</option>
+                            <option value="condo">Condo</option>
+                            <option value="apartment">Apartment</option>
+                            <option value="townhouse">Townhouse</option>
+                            <option value="villa">Villa</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <label class="filter-label">Bedrooms</label>
+                    <div class="filter-input-wrap">
+                        <i class="fa-solid fa-bed"></i>
+                        <select id="filterBeds" class="filter-input">
+                            <option value="all">Any</option>
+                            <option value="1">1+</option>
+                            <option value="2">2+</option>
+                            <option value="3">3+</option>
+                            <option value="4">4+</option>
+                            <option value="5">5+</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <label class="filter-label">Price Range</label>
+                    <div class="filter-input-wrap">
+                        <i class="fa-solid fa-tag"></i>
+                        <select id="filterPrice" class="filter-input">
+                            <option value="all">Any Price</option>
+                            <option value="0-200000">Under $200K</option>
+                            <option value="200000-400000">$200K - $400K</option>
+                            <option value="400000-600000">$400K - $600K</option>
+                            <option value="600000-1000000">$600K - $1M</option>
+                            <option value="1000000-99999999">$1M+</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <div class="d-flex gap-2">
+                        <button id="applyFilters" class="btn-apply flex-grow-1">
+                            <i class="fa-solid fa-magnifying-glass me-2"></i>Search
+                        </button>
+                        <button id="resetFilters" class="btn-reset" title="Reset filters">
+                            <i class="fa-solid fa-rotate-left"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PROPERTIES GRID ================= -->
+<section class="py-5" id="properties-grid">
+    <div class="container">
+
+        <!-- Results Header -->
+        <div class="results-header">
+            <div>
+                <h2 class="fw-bold mb-1">Available Properties</h2>
+                <p class="text-muted mb-0">
+                    Showing <span id="resultsCount" class="fw-semibold text-primary">9</span> properties
+                </p>
+            </div>
+            <div class="sort-wrap">
+                <label class="me-2 small text-muted">Sort by:</label>
+                <select id="sortBy" class="sort-select">
+                    <option value="default">Default</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="beds">Most Bedrooms</option>
+                    <option value="newest">Newest First</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Property Grid -->
+        <div class="row g-4" id="propertyGrid">
+
+            <!-- Property 1 -->
+            <div class="col-md-6 col-lg-4 property-item"
+                 data-type="house"
+                 data-beds="4"
+                 data-price="450000"
+                 data-location="Cebu City"
+                 data-date="2026-01-15">
+                <div class="property-card-page">
+                    <div class="property-image-page">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop" alt="Modern Family House">
+                        <span class="property-badge badge-sale">For Sale</span>
+                        <span class="virtual-tour-badge"><i class="fa-solid fa-eye"></i> Virtual Tour</span>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="property-content-page">
+                        <div class="property-location-page">
+                            <i class="fa-solid fa-location-dot"></i> Cebu City
+                        </div>
+                        <h3>Modern Family House</h3>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 250 sqm</span>
+                        </div>
+                        <div class="property-footer-page">
+                            <strong class="property-price">$450,000</strong>
+                            <a href="#" class="btn-view-detail">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 2 -->
+            <div class="col-md-6 col-lg-4 property-item"
+                 data-type="condo"
+                 data-beds="2"
+                 data-price="300000"
+                 data-location="IT Park, Cebu"
+                 data-date="2026-02-20">
+                <div class="property-card-page">
+                    <div class="property-image-page">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop" alt="Luxury Condo">
+                        <span class="property-badge badge-sale">For Sale</span>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="property-content-page">
+                        <div class="property-location-page">
+                            <i class="fa-solid fa-location-dot"></i> IT Park, Cebu
+                        </div>
+                        <h3>Luxury Condo</h3>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 2 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 120 sqm</span>
+                        </div>
+                        <div class="property-footer-page">
+                            <strong class="property-price">$300,000</strong>
+                            <a href="#" class="btn-view-detail">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 3 -->
+            <div class="col-md-6 col-lg-4 property-item"
+                 data-type="villa"
+                 data-beds="5"
+                 data-price="600000"
+                 data-location="Mandaue City"
+                 data-date="2026-01-05">
+                <div class="property-card-page">
+                    <div class="property-image-page">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2071&auto=format&fit=crop" alt="Elegant Villa">
+                        <span class="property-badge badge-sale">For Sale</span>
+                        <span class="virtual-tour-badge"><i class="fa-solid fa-eye"></i> Virtual Tour</span>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="property-content-page">
+                        <div class="property-location-page">
+                            <i class="fa-solid fa-location-dot"></i> Mandaue City
+                        </div>
+                        <h3>Elegant Villa</h3>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 4 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 350 sqm</span>
+                        </div>
+                        <div class="property-footer-page">
+                            <strong class="property-price">$600,000</strong>
+                            <a href="#" class="btn-view-detail">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 4 -->
+            <div class="col-md-6 col-lg-4 property-item"
+                 data-type="apartment"
+                 data-beds="1"
+                 data-price="150000"
+                 data-location="Lahug, Cebu"
+                 data-date="2026-03-10">
+                <div class="property-card-page">
+                    <div class="property-image-page">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=2070&auto=format&fit=crop" alt="Cozy Apartment">
+                        <span class="property-badge badge-rent">For Rent</span>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="property-content-page">
+                        <div class="property-location-page">
+                            <i class="fa-solid fa-location-dot"></i> Lahug, Cebu
+                        </div>
+                        <h3>Cozy Studio Apartment</h3>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 1 Bed</span>
+                            <span><i class="fa-solid fa-bath"></i> 1 Bath</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 45 sqm</span>
+                        </div>
+                        <div class="property-footer-page">
+                            <strong class="property-price">$150,000</strong>
+                            <a href="#" class="btn-view-detail">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 5 -->
+            <div class="col-md-6 col-lg-4 property-item"
+                 data-type="townhouse"
+                 data-beds="3"
+                 data-price="380000"
+                 data-location="Talisay City"
+                 data-date="2026-02-28">
+                <div class="property-card-page">
+                    <div class="property-image-page">
+                        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=2070&auto=format&fit=crop" alt="Townhouse">
+                        <span class="property-badge badge-sale">For Sale</span>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="property-content-page">
+                        <div class="property-location-page">
+                            <i class="fa-solid fa-location-dot"></i> Talisay City
+                        </div>
+                        <h3>Modern Townhouse</h3>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 180 sqm</span>
+                        </div>
+                        <div class="property-footer-page">
+                            <strong class="property-price">$380,000</strong>
+                            <a href="#" class="btn-view-detail">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 6 -->
+            <div class="col-md-6 col-lg-4 property-item"
+                 data-type="house"
+                 data-beds="4"
+                 data-price="550000"
+                 data-location="Banilad, Cebu"
+                 data-date="2026-03-01">
+                <div class="property-card-page">
+                    <div class="property-image-page">
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=2070&auto=format&fit=crop" alt="Suburban House">
+                        <span class="property-badge badge-sale">For Sale</span>
+                        <span class="virtual-tour-badge"><i class="fa-solid fa-eye"></i> Virtual Tour</span>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="property-content-page">
+                        <div class="property-location-page">
+                            <i class="fa-solid fa-location-dot"></i> Banilad, Cebu
+                        </div>
+                        <h3>Suburban Family Home</h3>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 4 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 280 sqm</span>
+                        </div>
+                        <div class="property-footer-page">
+                            <strong class="property-price">$550,000</strong>
+                            <a href="#" class="btn-view-detail">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 7 -->
+            <div class="col-md-6 col-lg-4 property-item"
+                 data-type="condo"
+                 data-beds="3"
+                 data-price="720000"
+                 data-location="Cebu Business Park"
+                 data-date="2026-01-25">
+                <div class="property-card-page">
+                    <div class="property-image-page">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2053&auto=format&fit=crop" alt="Penthouse Condo">
+                        <span class="property-badge badge-sale">For Sale</span>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="property-content-page">
+                        <div class="property-location-page">
+                            <i class="fa-solid fa-location-dot"></i> Cebu Business Park
+                        </div>
+                        <h3>Skyline Penthouse</h3>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 3 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 3 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 200 sqm</span>
+                        </div>
+                        <div class="property-footer-page">
+                            <strong class="property-price">$720,000</strong>
+                            <a href="#" class="btn-view-detail">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 8 -->
+            <div class="col-md-6 col-lg-4 property-item"
+                 data-type="apartment"
+                 data-beds="2"
+                 data-price="220000"
+                 data-location="Mabolo, Cebu"
+                 data-date="2026-03-15">
+                <div class="property-card-page">
+                    <div class="property-image-page">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?q=80&w=2080&auto=format&fit=crop" alt="Modern Apartment">
+                        <span class="property-badge badge-rent">For Rent</span>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="property-content-page">
+                        <div class="property-location-page">
+                            <i class="fa-solid fa-location-dot"></i> Mabolo, Cebu
+                        </div>
+                        <h3>Contemporary Apartment</h3>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 2 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 2 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 90 sqm</span>
+                        </div>
+                        <div class="property-footer-page">
+                            <strong class="property-price">$220,000</strong>
+                            <a href="#" class="btn-view-detail">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property 9 -->
+            <div class="col-md-6 col-lg-4 property-item"
+                 data-type="villa"
+                 data-beds="5"
+                 data-price="1250000"
+                 data-location="Maria Luisa, Cebu"
+                 data-date="2026-02-10">
+                <div class="property-card-page">
+                    <div class="property-image-page">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop" alt="Luxury Villa">
+                        <span class="property-badge badge-sale">For Sale</span>
+                        <span class="virtual-tour-badge"><i class="fa-solid fa-eye"></i> Virtual Tour</span>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <i class="fa-regular fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="property-content-page">
+                        <div class="property-location-page">
+                            <i class="fa-solid fa-location-dot"></i> Maria Luisa, Cebu
+                        </div>
+                        <h3>Luxury Estate Villa</h3>
+                        <div class="property-features">
+                            <span><i class="fa-solid fa-bed"></i> 5 Beds</span>
+                            <span><i class="fa-solid fa-bath"></i> 5 Baths</span>
+                            <span><i class="fa-solid fa-ruler-combined"></i> 500 sqm</span>
+                        </div>
+                        <div class="property-footer-page">
+                            <strong class="property-price">$1,250,000</strong>
+                            <a href="#" class="btn-view-detail">View Details <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- No Results Message -->
+        <div id="noResults" class="no-results d-none">
+            <div class="no-results-icon">
+                <i class="fa-solid fa-house-circle-xmark"></i>
+            </div>
+            <h3 class="fw-bold">No properties found</h3>
+            <p class="text-muted">Try adjusting your filters to see more results.</p>
+            <button id="clearAllFilters" class="btn-apply mt-2">
+                <i class="fa-solid fa-rotate-left me-2"></i>Clear All Filters
+            </button>
+        </div>
+
+        <!-- Pagination -->
+        <nav class="pagination-wrap" aria-label="Property pagination">
+            <ul class="pagination justify-content-center mb-0">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#" tabindex="-1" aria-disabled="true">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </a>
+                </li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item"><a class="page-link" href="#">...</a></li>
+                <li class="page-item"><a class="page-link" href="#">12</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="cta-properties text-center text-white p-5 rounded-4">
+            <h2 class="fw-bold mb-3">Can't Find What You're Looking For?</h2>
+            <p class="mb-4 mx-auto" style="max-width: 600px;">
+                Let our expert agents help you find the perfect property based on your specific needs.
+            </p>
+            <div class="d-flex flex-wrap gap-3 justify-content-center">
+                <a href="contact.html" class="btn btn-light btn-lg rounded-pill px-5 py-3 fw-semibold text-primary">
+                    Contact an Agent <i class="fa-solid fa-arrow-right ms-2"></i>
+                </a>
+                <a href="services.html" class="btn btn-outline-light btn-lg rounded-pill px-5 py-3 fw-semibold">
+                    Our Services
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer-modern">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-5">
+                <h5><i class="fa-solid fa-house me-2 text-primary"></i>HomeQuest</h5>
+                <p class="text-muted">
+                    Helping you find your dream property with trusted real estate services.
+                </p>
+            </div>
+            <div class="col-md-3">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="../index.html" class="text-decoration-none text-muted">Home</a></li>
+                    <li><a href="properties.html" class="text-decoration-none text-muted">Properties</a></li>
+                    <li><a href="gallery.html" class="text-decoration-none text-muted">Gallery</a></li>
+                    <li><a href="about.html" class="text-decoration-none text-muted">About</a></li>
+                    <li><a href="services.html" class="text-decoration-none text-muted">Services</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h5>Contact</h5>
+                <p><i class="fa-regular fa-envelope me-2"></i>info@homequest.com</p>
+                <p><i class="fa-solid fa-phone me-2"></i>+63 991 103 2708</p>
+            </div>
+        </div>
+        <div class="footer-bottom mt-4 text-center">
+            © 2026 HomeQuest Real Estate. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="../js/script.js"></script>
+</body>
+</html>
